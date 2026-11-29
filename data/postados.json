@@ -122,7 +122,8 @@
   "camara-522713": "comissao",
   "camara-519258": "comissao",
   "camara-2142844": "comissao",
-  "camara-2086981": "comissao"
+  "camara-2086981": "comissao",
+  "camara-2479738": "comissao"
  },
  "composicao": {
   "cargo": "ministro",
@@ -313,7 +314,7 @@
   ]
  },
  "pautaDoDia": {
-  "data": "2026-11-28",
+  "data": "2026-11-29",
   "itens": []
  }
 }
