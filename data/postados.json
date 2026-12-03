@@ -123,7 +123,9 @@
   "camara-519258": "comissao",
   "camara-2142844": "comissao",
   "camara-2086981": "comissao",
-  "camara-2479738": "comissao"
+  "camara-2479738": "comissao",
+  "senado-166999": "plenario",
+  "camara-2557024": "comissao"
  },
  "composicao": {
   "cargo": "ministro",
@@ -314,7 +316,7 @@
   ]
  },
  "pautaDoDia": {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "itens": []
  }
 }
