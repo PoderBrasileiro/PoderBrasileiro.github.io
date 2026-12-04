@@ -71,7 +71,7 @@
   "camara-463451": "plenario",
   "camara-2402861": "comissao",
   "camara-2447265": "comissao",
-  "camara-2500080": "outra-casa",
+  "camara-2500080": "promulgada",
   "camara-276180": "plenario",
   "senado-168484": "plenario",
   "senado-136804": "plenario",
@@ -118,14 +118,19 @@
   "camara-2544926": "plenario",
   "camara-2270800": "comissao",
   "camara-2551011": "plenario",
-  "camara-1228863": "comissao",
+  "camara-1228863": "plenario",
   "camara-522713": "comissao",
   "camara-519258": "comissao",
   "camara-2142844": "comissao",
   "camara-2086981": "comissao",
   "camara-2479738": "comissao",
   "senado-166999": "plenario",
-  "camara-2557024": "comissao"
+  "camara-2557024": "comissao",
+  "camara-2341717": "promulgada",
+  "camara-113412": "comissao",
+  "camara-2122682": "comissao",
+  "camara-2341862": "promulgada",
+  "camara-2231221": "comissao"
  },
  "composicao": {
   "cargo": "ministro",
@@ -316,7 +321,7 @@
   ]
  },
  "pautaDoDia": {
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "itens": []
  }
 }
