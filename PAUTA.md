@@ -1,4 +1,4 @@
-# Pauta de 21/12/2026
+# Pauta de 22/12/2026
 
 Mais fácil pela página: https://poderbrasileiro.github.io/pauta/
 
