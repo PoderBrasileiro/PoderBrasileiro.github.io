@@ -142,7 +142,8 @@
   "senado-176820": "plenario",
   "camara-2145273": "comissao",
   "camara-2293703": "promulgada",
-  "camara-2563273": "plenario"
+  "camara-2563273": "plenario",
+  "camara-355205": "plenario"
  },
  "composicao": {
   "cargo": "ministro",
@@ -333,7 +334,7 @@
   ]
  },
  "pautaDoDia": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "itens": []
  }
 }
