@@ -1,4 +1,4 @@
-# Pauta de 01/01/2027
+# Pauta de 02/01/2027
 
 Mais fácil pela página: https://poderbrasileiro.github.io/pauta/
 
